@@ -68,28 +68,28 @@ export default function ProgramsPage() {
               id: "1",
               name: "Personalized Rehab Programs",
               price: "Custom Assessment",
-              imageSrc: "http://img.b2bpic.net/free-photo/retirement-senior-man-sitting-yoga-mat-stretching-legs-muscles-using-resistance-elastic-band-training-body-flexibility-pensioner-sportswear-slimming-weight-muscle-training-living-room_482257-15928.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/retirement-senior-man-sitting-yoga-mat-stretching-legs-muscles-using-resistance-elastic-band-training-body-flexibility-pensioner-sportswear-slimming-weight-muscle-training-living-room_482257-15928.jpg?_wi=3",
               imageAlt: "Personalized rehabilitation program",
             },
             {
               id: "2",
               name: "Senior Rehabilitation Fitness",
               price: "Specialized Care",
-              imageSrc: "http://img.b2bpic.net/free-photo/retirement-senior-man-sitting-yoga-mat-stretching-legs-muscles-using-resistance-elastic-band-training-body-flexibility-pensioner-sportswear-slimming-weight-muscle-training-living-room_482257-15928.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/retirement-senior-man-sitting-yoga-mat-stretching-legs-muscles-using-resistance-elastic-band-training-body-flexibility-pensioner-sportswear-slimming-weight-muscle-training-living-room_482257-15928.jpg?_wi=4",
               imageAlt: "Senior rehabilitation fitness",
             },
             {
               id: "3",
               name: "Sports Injury Recovery",
               price: "Athlete-Focused",
-              imageSrc: "http://img.b2bpic.net/free-photo/female-patient-hanging-suspensions-rehabilitation-center_169016-41366.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/female-patient-hanging-suspensions-rehabilitation-center_169016-41366.jpg?_wi=3",
               imageAlt: "Sports injury recovery program",
             },
             {
               id: "4",
               name: "Chronic Pain Recovery Programs",
               price: "Long-term Support",
-              imageSrc: "http://img.b2bpic.net/free-photo/doctor-helping-patient-rehabilitation_23-2150321560.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/doctor-helping-patient-rehabilitation_23-2150321560.jpg?_wi=5",
               imageAlt: "Chronic pain management program",
             },
           ]}
@@ -126,7 +126,7 @@ export default function ProgramsPage() {
       {/* Footer */}
       <div id="footer" data-section="footer">
         <FooterMedia
-          imageSrc="http://img.b2bpic.net/free-photo/woman-having-rehabilitation-after-injury-physiotherapy-room_1157-38498.jpg"
+          imageSrc="http://img.b2bpic.net/free-photo/woman-having-rehabilitation-after-injury-physiotherapy-room_1157-38498.jpg?_wi=4"
           imageAlt="Revive Rehab Gym facility"
           logoText="Revive Rehab Gym"
           copyrightText="© 2025 Revive Rehab Gym. All rights reserved."
