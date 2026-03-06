@@ -71,11 +71,11 @@ export default function ServicesPage() {
               icon: Bandage,
               mediaItems: [
                 {
-                  imageSrc: "http://img.b2bpic.net/free-photo/young-woman-doctors-appointment-with-rehabilitologist_169016-40101.jpg",
+                  imageSrc: "http://img.b2bpic.net/free-photo/young-woman-doctors-appointment-with-rehabilitologist_169016-40101.jpg?_wi=10",
                   imageAlt: "Physiotherapy rehabilitation session",
                 },
                 {
-                  imageSrc: "http://img.b2bpic.net/free-photo/workout-with-personal-trainer-client-smiles_23-2148795185.jpg",
+                  imageSrc: "http://img.b2bpic.net/free-photo/workout-with-personal-trainer-client-smiles_23-2148795185.jpg?_wi=6",
                   imageAlt: "Mobility therapy recovery",
                 },
               ],
@@ -86,11 +86,11 @@ export default function ServicesPage() {
               icon: Stethoscope,
               mediaItems: [
                 {
-                  imageSrc: "http://img.b2bpic.net/free-photo/personal-trainer-assisting-woman-with-disabilities-her-workout-sports-rehab-centre-with-physiotherapists-patients-working-together-towards-healing_1321-3632.jpg",
+                  imageSrc: "http://img.b2bpic.net/free-photo/personal-trainer-assisting-woman-with-disabilities-her-workout-sports-rehab-centre-with-physiotherapists-patients-working-together-towards-healing_1321-3632.jpg?_wi=3",
                   imageAlt: "Post-surgery rehabilitation",
                 },
                 {
-                  imageSrc: "http://img.b2bpic.net/free-photo/young-woman-doctors-appointment-with-rehabilitologist_169016-40101.jpg",
+                  imageSrc: "http://img.b2bpic.net/free-photo/young-woman-doctors-appointment-with-rehabilitologist_169016-40101.jpg?_wi=11",
                   imageAlt: "Recovery training session",
                 },
               ],
@@ -101,11 +101,11 @@ export default function ServicesPage() {
               icon: Activity,
               mediaItems: [
                 {
-                  imageSrc: "http://img.b2bpic.net/free-photo/young-woman-doctors-appointment-with-rehabilitologist_169016-40101.jpg",
+                  imageSrc: "http://img.b2bpic.net/free-photo/young-woman-doctors-appointment-with-rehabilitologist_169016-40101.jpg?_wi=12",
                   imageAlt: "Assisted physiotherapy training",
                 },
                 {
-                  imageSrc: "http://img.b2bpic.net/free-photo/workout-with-personal-trainer-client-smiles_23-2148795185.jpg",
+                  imageSrc: "http://img.b2bpic.net/free-photo/workout-with-personal-trainer-client-smiles_23-2148795185.jpg?_wi=7",
                   imageAlt: "Therapeutic exercise session",
                 },
               ],
@@ -116,11 +116,11 @@ export default function ServicesPage() {
               icon: Zap,
               mediaItems: [
                 {
-                  imageSrc: "http://img.b2bpic.net/free-photo/workout-with-personal-trainer-client-smiles_23-2148795185.jpg",
+                  imageSrc: "http://img.b2bpic.net/free-photo/workout-with-personal-trainer-client-smiles_23-2148795185.jpg?_wi=8",
                   imageAlt: "Flexibility therapy session",
                 },
                 {
-                  imageSrc: "http://img.b2bpic.net/free-photo/young-woman-doctors-appointment-with-rehabilitologist_169016-40101.jpg",
+                  imageSrc: "http://img.b2bpic.net/free-photo/young-woman-doctors-appointment-with-rehabilitologist_169016-40101.jpg?_wi=13",
                   imageAlt: "Range of motion training",
                 },
               ],
@@ -131,11 +131,11 @@ export default function ServicesPage() {
               icon: Zap,
               mediaItems: [
                 {
-                  imageSrc: "http://img.b2bpic.net/free-photo/young-woman-doctors-appointment-with-rehabilitologist_169016-40101.jpg",
+                  imageSrc: "http://img.b2bpic.net/free-photo/young-woman-doctors-appointment-with-rehabilitologist_169016-40101.jpg?_wi=14",
                   imageAlt: "Strength training recovery",
                 },
                 {
-                  imageSrc: "http://img.b2bpic.net/free-photo/workout-with-personal-trainer-client-smiles_23-2148795185.jpg",
+                  imageSrc: "http://img.b2bpic.net/free-photo/workout-with-personal-trainer-client-smiles_23-2148795185.jpg?_wi=9",
                   imageAlt: "Conditioning exercise session",
                 },
               ],
@@ -146,11 +146,11 @@ export default function ServicesPage() {
               icon: Heart,
               mediaItems: [
                 {
-                  imageSrc: "http://img.b2bpic.net/free-photo/doctor-helping-patient-rehabilitation_23-2150321560.jpg",
+                  imageSrc: "http://img.b2bpic.net/free-photo/doctor-helping-patient-rehabilitation_23-2150321560.jpg?_wi=4",
                   imageAlt: "Pain management therapy",
                 },
                 {
-                  imageSrc: "http://img.b2bpic.net/free-photo/young-woman-doctors-appointment-with-rehabilitologist_169016-40101.jpg",
+                  imageSrc: "http://img.b2bpic.net/free-photo/young-woman-doctors-appointment-with-rehabilitologist_169016-40101.jpg?_wi=15",
                   imageAlt: "Therapeutic recovery session",
                 },
               ],
@@ -187,7 +187,7 @@ export default function ServicesPage() {
       {/* Footer */}
       <div id="footer" data-section="footer">
         <FooterMedia
-          imageSrc="http://img.b2bpic.net/free-photo/woman-having-rehabilitation-after-injury-physiotherapy-room_1157-38498.jpg"
+          imageSrc="http://img.b2bpic.net/free-photo/woman-having-rehabilitation-after-injury-physiotherapy-room_1157-38498.jpg?_wi=3"
           imageAlt="Revive Rehab Gym facility"
           logoText="Revive Rehab Gym"
           copyrightText="© 2025 Revive Rehab Gym. All rights reserved."
