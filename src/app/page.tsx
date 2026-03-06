@@ -199,11 +199,11 @@ export default function HomePage() {
               icon: Bandage,
               mediaItems: [
                 {
-                  imageSrc: "http://img.b2bpic.net/free-photo/young-woman-doctors-appointment-with-rehabilitologist_169016-40101.jpg",
+                  imageSrc: "http://img.b2bpic.net/free-photo/young-woman-doctors-appointment-with-rehabilitologist_169016-40101.jpg?_wi=1",
                   imageAlt: "Physiotherapy rehabilitation session",
                 },
                 {
-                  imageSrc: "http://img.b2bpic.net/free-photo/workout-with-personal-trainer-client-smiles_23-2148795185.jpg",
+                  imageSrc: "http://img.b2bpic.net/free-photo/workout-with-personal-trainer-client-smiles_23-2148795185.jpg?_wi=1",
                   imageAlt: "Mobility therapy recovery",
                 },
               ],
@@ -214,11 +214,11 @@ export default function HomePage() {
               icon: Stethoscope,
               mediaItems: [
                 {
-                  imageSrc: "http://img.b2bpic.net/free-photo/personal-trainer-assisting-woman-with-disabilities-her-workout-sports-rehab-centre-with-physiotherapists-patients-working-together-towards-healing_1321-3632.jpg",
+                  imageSrc: "http://img.b2bpic.net/free-photo/personal-trainer-assisting-woman-with-disabilities-her-workout-sports-rehab-centre-with-physiotherapists-patients-working-together-towards-healing_1321-3632.jpg?_wi=1",
                   imageAlt: "Post-surgery rehabilitation",
                 },
                 {
-                  imageSrc: "http://img.b2bpic.net/free-photo/young-woman-doctors-appointment-with-rehabilitologist_169016-40101.jpg",
+                  imageSrc: "http://img.b2bpic.net/free-photo/young-woman-doctors-appointment-with-rehabilitologist_169016-40101.jpg?_wi=2",
                   imageAlt: "Recovery training session",
                 },
               ],
@@ -229,11 +229,11 @@ export default function HomePage() {
               icon: Activity,
               mediaItems: [
                 {
-                  imageSrc: "http://img.b2bpic.net/free-photo/young-woman-doctors-appointment-with-rehabilitologist_169016-40101.jpg",
+                  imageSrc: "http://img.b2bpic.net/free-photo/young-woman-doctors-appointment-with-rehabilitologist_169016-40101.jpg?_wi=3",
                   imageAlt: "Assisted physiotherapy training",
                 },
                 {
-                  imageSrc: "http://img.b2bpic.net/free-photo/workout-with-personal-trainer-client-smiles_23-2148795185.jpg",
+                  imageSrc: "http://img.b2bpic.net/free-photo/workout-with-personal-trainer-client-smiles_23-2148795185.jpg?_wi=2",
                   imageAlt: "Therapeutic exercise session",
                 },
               ],
@@ -244,11 +244,11 @@ export default function HomePage() {
               icon: Zap,
               mediaItems: [
                 {
-                  imageSrc: "http://img.b2bpic.net/free-photo/workout-with-personal-trainer-client-smiles_23-2148795185.jpg",
+                  imageSrc: "http://img.b2bpic.net/free-photo/workout-with-personal-trainer-client-smiles_23-2148795185.jpg?_wi=3",
                   imageAlt: "Flexibility therapy session",
                 },
                 {
-                  imageSrc: "http://img.b2bpic.net/free-photo/young-woman-doctors-appointment-with-rehabilitologist_169016-40101.jpg",
+                  imageSrc: "http://img.b2bpic.net/free-photo/young-woman-doctors-appointment-with-rehabilitologist_169016-40101.jpg?_wi=4",
                   imageAlt: "Range of motion training",
                 },
               ],
@@ -259,11 +259,11 @@ export default function HomePage() {
               icon: Activity,
               mediaItems: [
                 {
-                  imageSrc: "http://img.b2bpic.net/free-photo/young-woman-doctors-appointment-with-rehabilitologist_169016-40101.jpg",
+                  imageSrc: "http://img.b2bpic.net/free-photo/young-woman-doctors-appointment-with-rehabilitologist_169016-40101.jpg?_wi=5",
                   imageAlt: "Strength training recovery",
                 },
                 {
-                  imageSrc: "http://img.b2bpic.net/free-photo/workout-with-personal-trainer-client-smiles_23-2148795185.jpg",
+                  imageSrc: "http://img.b2bpic.net/free-photo/workout-with-personal-trainer-client-smiles_23-2148795185.jpg?_wi=4",
                   imageAlt: "Conditioning exercise session",
                 },
               ],
@@ -274,11 +274,11 @@ export default function HomePage() {
               icon: Heart,
               mediaItems: [
                 {
-                  imageSrc: "http://img.b2bpic.net/free-photo/doctor-helping-patient-rehabilitation_23-2150321560.jpg",
+                  imageSrc: "http://img.b2bpic.net/free-photo/doctor-helping-patient-rehabilitation_23-2150321560.jpg?_wi=1",
                   imageAlt: "Pain management therapy",
                 },
                 {
-                  imageSrc: "http://img.b2bpic.net/free-photo/young-woman-doctors-appointment-with-rehabilitologist_169016-40101.jpg",
+                  imageSrc: "http://img.b2bpic.net/free-photo/young-woman-doctors-appointment-with-rehabilitologist_169016-40101.jpg?_wi=6",
                   imageAlt: "Therapeutic recovery session",
                 },
               ],
@@ -302,28 +302,28 @@ export default function HomePage() {
               id: "1",
               name: "Personalized Rehab Programs",
               price: "Custom Assessment",
-              imageSrc: "http://img.b2bpic.net/free-photo/retirement-senior-man-sitting-yoga-mat-stretching-legs-muscles-using-resistance-elastic-band-training-body-flexibility-pensioner-sportswear-slimming-weight-muscle-training-living-room_482257-15928.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/retirement-senior-man-sitting-yoga-mat-stretching-legs-muscles-using-resistance-elastic-band-training-body-flexibility-pensioner-sportswear-slimming-weight-muscle-training-living-room_482257-15928.jpg?_wi=1",
               imageAlt: "Personalized rehabilitation program",
             },
             {
               id: "2",
               name: "Senior Rehabilitation Fitness",
               price: "Specialized Care",
-              imageSrc: "http://img.b2bpic.net/free-photo/retirement-senior-man-sitting-yoga-mat-stretching-legs-muscles-using-resistance-elastic-band-training-body-flexibility-pensioner-sportswear-slimming-weight-muscle-training-living-room_482257-15928.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/retirement-senior-man-sitting-yoga-mat-stretching-legs-muscles-using-resistance-elastic-band-training-body-flexibility-pensioner-sportswear-slimming-weight-muscle-training-living-room_482257-15928.jpg?_wi=2",
               imageAlt: "Senior rehabilitation fitness",
             },
             {
               id: "3",
               name: "Sports Injury Recovery",
               price: "Athlete-Focused",
-              imageSrc: "http://img.b2bpic.net/free-photo/female-patient-hanging-suspensions-rehabilitation-center_169016-41366.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/female-patient-hanging-suspensions-rehabilitation-center_169016-41366.jpg?_wi=1",
               imageAlt: "Sports injury recovery program",
             },
             {
               id: "4",
               name: "Chronic Pain Recovery Programs",
               price: "Long-term Support",
-              imageSrc: "http://img.b2bpic.net/free-photo/doctor-helping-patient-rehabilitation_23-2150321560.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/doctor-helping-patient-rehabilitation_23-2150321560.jpg?_wi=2",
               imageAlt: "Chronic pain management program",
             },
           ]}
@@ -348,7 +348,7 @@ export default function HomePage() {
               value: "96%",
               title: "Recovery Success Rate",
               description: "Clients achieving their rehabilitation goals",
-              imageSrc: "http://img.b2bpic.net/free-photo/doctor-starting-meeting-treatment-center-discuss-future-care-plans_482257-112495.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/doctor-starting-meeting-treatment-center-discuss-future-care-plans_482257-112495.jpg?_wi=1",
               imageAlt: "Successful rehabilitation team",
             },
             {
@@ -356,7 +356,7 @@ export default function HomePage() {
               value: "2,500+",
               title: "Clients Recovered",
               description: "Lives improved through our programs",
-              imageSrc: "http://img.b2bpic.net/free-photo/young-woman-doctors-appointment-with-rehabilitologist_169016-40101.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/young-woman-doctors-appointment-with-rehabilitologist_169016-40101.jpg?_wi=7",
               imageAlt: "Client recovery journey",
             },
             {
@@ -364,7 +364,7 @@ export default function HomePage() {
               value: "15+",
               title: "Specialized Programs",
               description: "Tailored recovery solutions available",
-              imageSrc: "http://img.b2bpic.net/free-photo/female-patient-hanging-suspensions-rehabilitation-center_169016-41366.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/female-patient-hanging-suspensions-rehabilitation-center_169016-41366.jpg?_wi=2",
               imageAlt: "Specialized rehabilitation program",
             },
           ]}
@@ -389,7 +389,7 @@ export default function HomePage() {
               name: "Sarah Johnson",
               handle: "Post-Surgery Recovery",
               testimonial: "After my knee surgery, I was worried I'd never move normally again. The team at Revive helped me regain full mobility in just 4 months. Their personalized approach made all the difference in my recovery journey.",
-              imageSrc: "http://img.b2bpic.net/free-photo/young-asian-female-daughter-visit-elderly-senior-woman-patient-mother-hospital-support-motivate-healthcare-medical-concept_554837-56.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/young-asian-female-daughter-visit-elderly-senior-woman-patient-mother-hospital-support-motivate-healthcare-medical-concept_554837-56.jpg?_wi=1",
               imageAlt: "Sarah Johnson",
             },
             {
@@ -405,7 +405,7 @@ export default function HomePage() {
               name: "Emily Rodriguez",
               handle: "Sports Injury Recovery",
               testimonial: "As a competitive athlete, I needed someone who understood my goals. The sports rehabilitation program got me back to training safely and stronger than before. Thank you, Revive!",
-              imageSrc: "http://img.b2bpic.net/free-photo/adult-woman-therapy-session_23-2148758727.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/adult-woman-therapy-session_23-2148758727.jpg?_wi=1",
               imageAlt: "Emily Rodriguez",
             },
             {
@@ -506,7 +506,7 @@ export default function HomePage() {
 
       <div id="footer" data-section="footer">
         <FooterMedia
-          imageSrc="http://img.b2bpic.net/free-photo/woman-having-rehabilitation-after-injury-physiotherapy-room_1157-38498.jpg"
+          imageSrc="http://img.b2bpic.net/free-photo/woman-having-rehabilitation-after-injury-physiotherapy-room_1157-38498.jpg?_wi=1"
           imageAlt="Revive Rehab Gym facility"
           logoText="Revive Rehab Gym"
           copyrightText="© 2025 Revive Rehab Gym. All rights reserved."
