@@ -125,7 +125,7 @@ export default function BookingPage() {
 
       <div id="footer" data-section="footer">
         <FooterMedia
-          imageSrc="http://img.b2bpic.net/free-photo/woman-having-rehabilitation-after-injury-physiotherapy-room_1157-38498.jpg"
+          imageSrc="http://img.b2bpic.net/free-photo/woman-having-rehabilitation-after-injury-physiotherapy-room_1157-38498.jpg?_wi=5"
           imageAlt="Revive Rehab Gym facility"
           logoText="Revive Rehab Gym"
           copyrightText="© 2025 Revive Rehab Gym. All rights reserved."
